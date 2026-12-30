@@ -1,0 +1,135 @@
+{
+  "title": "Choose the visual world",
+  "question": "The roll assigned Fillmore Handbill. Keep it, take an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "Fillmore Handbill",
+      "kicker": "THE ROLL",
+      "lineage": "1966-71 Fillmore psychedelic handbills",
+      "thesis": "A New Year celebration printed like a one-night gig poster.",
+      "palette": ["#e8452c", "#f5d64c", "#1b2a52", "#f3ead8"],
+      "materials": ["letterpress", "split-fountain ink"],
+      "viewport": "A full-bleed dated greeting with warped display type.",
+      "risk": "Reads nostalgic when the type is set timidly.",
+      "raised": [
+        {
+          "from": "challenger-microfiche",
+          "raise": "The greeting owns the whole viewport as one continuous printed sheet."
+        }
+      ],
+      "html": ".impeccable/mocks/decision/assigned.html",
+      "hero": "https://impeccable.style/worlds/cards/posters-covers-sleeves-fillmore-handbill-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/posters-covers-sleeves-fillmore-handbill.webp"
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "The Broadside Ballad",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "street-sold ballad sheets",
+      "thesis": "The celebration arrives as today's printed ballad.",
+      "palette": ["#1f1c18", "#efe5d0", "#a33327"],
+      "materials": ["woodcut", "rag paper"],
+      "viewport": "One tall sheet carrying the New Year greeting.",
+      "risk": "Also the direction most runs in this category land on.",
+      "html": ".impeccable/mocks/decision/model-pick.html"
+    },
+    {
+      "id": "challenger-saul-bass",
+      "kind": "challenger",
+      "catalogId": "posters-covers-sleeves-saul-bass-title",
+      "label": "Cut-Paper Countdown",
+      "verdict": "competitive",
+      "lineage": "Saul Bass title sequences",
+      "thesis": "The celebration unfolds as a timed sequence of bold paper-cut shapes.",
+      "palette": ["#d65a31", "#111111", "#f3ead8"],
+      "materials": ["cut paper", "flat ink"],
+      "viewport": "A full-bleed countdown built from hard-edged silhouettes.",
+      "case": "Fuses cleanly: the New Year moment becomes a timed reveal; loses narrowly on continuity.",
+      "risk": "Reads as a film title when the greeting is not the central message.",
+      "html": ".impeccable/mocks/decision/challenger-saul-bass.html",
+      "hero": "https://impeccable.style/worlds/cards/posters-covers-sleeves-saul-bass-title-hero.webp"
+    },
+    {
+      "id": "challenger-drawcord",
+      "kind": "challenger",
+      "catalogId": "textiles-weave-drape-fashion-drawcord-transforming-cape",
+      "label": "Gathered Gold",
+      "verdict": "declined",
+      "lineage": "transforming drawcord cape",
+      "palette": ["#111111", "#d4af37", "#69707a"],
+      "materials": ["matte silk", "gold cord"],
+      "case": "Fuses poorly: the transformation metaphor does not make the greeting easier to identify.",
+      "kept": "A single strong interaction and total environmental commitment."
+    },
+    {
+      "id": "challenger-azulejo",
+      "kind": "challenger",
+      "catalogId": "architecture-places-azulejo-station-hall",
+      "label": "Cobalt Tiles",
+      "verdict": "declined",
+      "lineage": "azulejo station halls",
+      "palette": ["#ffffff", "#174ea6", "#c5a52f"],
+      "materials": ["tin glaze", "tile grout"],
+      "case": "Fuses poorly: narrative tile panels add distance between the visitor and the greeting.",
+      "kept": "Strong whole-page framing and a disciplined blue-and-white palette."
+    },
+    {
+      "id": "challenger-console",
+      "kind": "challenger",
+      "catalogId": "digital-design-canon-dark-first-developer-console",
+      "label": "Midnight Console",
+      "verdict": "declined",
+      "lineage": "dark-first developer consoles",
+      "palette": ["#171717", "#d4d4d4", "#38bdf8"],
+      "materials": ["graphite", "hairline seams"],
+      "case": "Fuses poorly: the console grammar turns a personal greeting into a working surface.",
+      "kept": "High-contrast dark mode and precise visual hierarchy."
+    },
+    {
+      "id": "challenger-risograph",
+      "kind": "challenger",
+      "catalogId": "risograph-web-system",
+      "label": "Fluorescent Print",
+      "verdict": "declined",
+      "lineage": "risograph print",
+      "palette": ["#efe5d0", "#f15bb5", "#00bbf9", "#fee440"],
+      "materials": ["spot ink", "toothy paper"],
+      "case": "Fuses poorly: print misregistration competes with the greeting's clarity.",
+      "kept": "Tactile print texture and purposeful color overlap."
+    },
+    {
+      "id": "challenger-flight",
+      "kind": "challenger",
+      "catalogId": "signals-instruments-night-flight-six-pack",
+      "label": "Midnight Instruments",
+      "verdict": "declined",
+      "lineage": "night-flight instruments",
+      "palette": ["#111111", "#f4f4f4", "#55ff99"],
+      "materials": ["black glass", "luminous numerals"],
+      "case": "Fuses poorly: instrument reading order is unrelated to a celebratory greeting.",
+      "kept": "A calm, luminous night palette."
+    }
+  ],
+  "reroll": {
+    "registers": ["safer", "bolder"]
+  },
+  "buildPath": {
+    "value": "code",
+    "toggle": false
+  },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "The category standard",
+    "thesis": "A familiar celebratory greeting, executed impeccably.",
+    "palette": ["#ffffff", "#111827", "#2563eb"],
+    "materials": ["clean grid", "festive photography"],
+    "viewport": "A clear greeting with a share action.",
+    "risk": "Indistinguishable from the competition by design.",
+    "html": ".impeccable/mocks/decision/canon.html"
+  },
+  "steer": true
+}

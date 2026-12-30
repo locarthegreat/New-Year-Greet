@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050512">
+  <meta name="description" content="A 3D New Year celebration made for someone special.">
+  <title>For My Love - Happy New Year</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="topbar">
+    <a class="brand" href="#hero" aria-label="Back to the beginning">MY LOVE</a>
+    <button id="sound-toggle" type="button" aria-pressed="false">Fireworks: on</button>
+  </header>
+
+  <main>
+    <section id="hero" class="scene scene--hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="chapter">A little universe for you</p>
+        <h1 id="hero-title">You make my<br><em>world glow.</em></h1>
+        <p class="intro">So I made the night sky sparkle for you, my love.</p>
+        <div class="love-clock" aria-label="Time since June 6, 2023">
+          <p>We've been glowing together for</p>
+          <div class="love-clock__values" aria-live="off">
+            <div><strong id="years">0</strong><span>years</span></div>
+            <div><strong id="days">0</strong><span>days</span></div>
+            <div><strong id="hours">0</strong><span>hours</span></div>
+            <div><strong id="minutes">0</strong><span>minutes</span></div>
+            <div><strong id="seconds">0</strong><span>seconds</span></div>
+          </div>
+          <span class="love-clock__since">Since June 6, 2023</span>
+        </div>
+        <a class="scroll-cue" href="#memories">
+          <span>Scroll into our new year</span>
+          <b aria-hidden="true">↓</b>
+        </a>
+      </div>
+      <div class="orbit" aria-hidden="true">
+        <div class="orbit-ring orbit-ring--one"></div>
+        <div class="orbit-ring orbit-ring--two"></div>
+        <div class="orbit-heart">♥</div>
+      </div>
+    </section>
+
+    <section id="memories" class="scene scene--memories" aria-labelledby="memories-title">
+      <div class="memory-card" data-depth="0.12">
+        <p class="chapter">What I love about us</p>
+        <h2 id="memories-title">Every ordinary moment becomes magic with you.</h2>
+        <p>Your laugh, your kindness, the way you feel like home - all of it is my favorite part of every day.</p>
+      </div>
+      <div class="photo-stack" aria-label="Our favorite moments">
+        <figure class="photo photo--one"><img src="photos/03dab5fe-116f-4b28-b869-4196d1abf724.jfif" alt="A favorite memory together"></figure>
+        <figure class="photo photo--two"><img src="photos/0e0ea264-9caf-4e16-87f5-4642e60ddc30.jfif" alt="A favorite memory together"></figure>
+        <figure class="photo photo--three"><img src="photos/102ee383-ac58-4290-88c9-30a48b76bf95.jfif" alt="A favorite memory together"></figure>
+        <figure class="photo photo--four"><img src="photos/10fab95e-527e-430e-a59f-59e674d72f96.jfif" alt="A favorite memory together"></figure>
+      </div>
+      <div class="floating-word" aria-hidden="true">TOGETHER</div>
+    </section>
+
+    <section id="wish" class="scene scene--wish" aria-labelledby="wish-title">
+      <div class="wish-globe" aria-hidden="true">
+        <div class="wish-globe__core">2026</div>
+        <img class="globe-photo" src="photos/1e3b63d8-7fa1-48ba-b1eb-5b8dc4c801cb.jfif" alt="">
+      </div>
+      <div class="wish-copy">
+        <p class="chapter">My wish for us</p>
+        <h2 id="wish-title">More adventures.<br>More laughter.<br>More <em>you and me.</em></h2>
+        <p>I cannot wait to make more beautiful memories with you in the year ahead.</p>
+      </div>
+    </section>
+
+    <section id="celebrate" class="scene scene--celebrate" aria-labelledby="celebrate-title">
+      <div class="memory-ribbon" aria-label="More memories">
+        <img src="photos/21f1ed67-20ab-4efa-af8b-bba52b43289d.jfif" alt="A memory with my love">
+        <img src="photos/3ad4d6fc-d1dc-467c-96e1-7dc7f979276b.jfif" alt="A memory with my love">
+        <img src="photos/7e88b598-5a84-4325-aac1-58a209dea7c9.jfif" alt="A memory with my love">
+        <img src="photos/81b5ea7e-57a9-4d3d-bb20-db06a897332b.jfif" alt="A memory with my love">
+        <img src="photos/84cb82db-db7a-400c-b233-d70715f361bf.jfif" alt="A memory with my love">
+      </div>
+      <div class="celebration">
+        <p class="chapter">At midnight, and every day</p>
+        <h2 id="celebrate-title">Happy New Year,<br><em>my love.</em></h2>
+        <p>You are my favorite beginning, and I am so lucky to have you.</p>
+        <button id="celebrate-button" type="button">Light up the sky</button>
+        <p id="celebrate-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="poem" class="scene scene--poem" aria-labelledby="poem-title">
+      <div class="poem-frame">
+        <p class="chapter">A poem for my Gem</p>
+        <h2 id="poem-title">The universe feels kinder because of you.</h2>
+        <div class="poem-lines">
+          <p>In every sky, I find a little of your light,</p>
+          <p>A quiet sunrise that makes my world feel right.</p>
+          <p>Through every season, through every changing year,</p>
+          <p>My favorite place is still wherever you are near.</p>
+          <p>So here's to us, through every laugh and tear,</p>
+          <p>My heart chooses you - this year and every year.</p>
+        </div>
+        <p class="poem-signoff">Forever, my love.</p>
+        <button id="open-letter" type="button" aria-haspopup="dialog" aria-controls="letter-dialog">Open my letter</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="letter-dialog" class="letter-dialog" role="dialog" aria-modal="true" aria-labelledby="letter-title" hidden>
+    <div class="letter-backdrop" data-close-letter></div>
+    <article class="letter-paper" tabindex="-1">
+        <button class="letter-close" type="button" aria-label="Close letter" data-close-letter>×</button>
+        <header>
+          <p class="letter-kicker">A letter for Gem</p>
+          <h2 id="letter-title">To my Gem,</h2>
+        </header>
+        <div class="letter-body">
+        <p>Happy New Year, love! ❤️</p>
+        <p>Another year has passed, and I'm really grateful na ikaw yung isa sa mga pinakamagandang part ng buhay ko. Before this year ends, I just want to remind you how much you mean to me and how thankful I am na dumating ka sa buhay ko.</p>
+        <p>I know hindi naman naging perfect lahat. We've had our misunderstandings, tampuhan, arguments, and moments na hindi tayo nagkakaintindihan. But despite all of those, I'm still here, choosing you and choosing us. I know marami pa tayong pagdadaanan, and I don't expect everything to be perfect. What I want is for us to keep learning, understanding, and growing together.</p>
+        <p>This coming year, I hope na mas marami pa tayong happy memories na mabuo. I hope we get to experience new things, achieve our goals, and support each other through every challenge. I want to be there for you, not just during your happiest days but also during the times when things get difficult. I want to be someone you can run to whenever the world feels too heavy.</p>
+        <p>Thank you for your patience, love, care, and for making me feel loved in your own ways. Thank you for staying, for understanding me, and for being you. I may not always be the perfect boyfriend, and sometimes I might fall short, but please know that I'm always willing to improve and become better, not just for myself but also for us.</p>
+        <p>My wish for this new year is simple: more years with you, more memories together, more laughter, more adventures, and more reasons to fall in love with you every single day.</p>
+        <p>Whatever this year brings, I hope we face it hand in hand. Let's continue choosing each other, even on the days when loving isn't always easy.</p>
+        <p><strong>Happy New Year, Gem!</strong> I hope this year will be kind to you and bring you closer to everything you've been wishing and praying for. I'm so proud of you, and I'll always be cheering for you.</p>
+        <p>I love you so much, love. Here's to another year of us. More New Years to celebrate together. ❤️</p>
+        <p class="letter-signature"><strong>Always yours,</strong><br>Carlo</p>
+        </div>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
